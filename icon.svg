@@ -1,0 +1,16 @@
+<svg height="128" width="128" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" fill="#f5debb"/>
+  <g fill="none" stroke="black" stroke-width="2">
+    <line x1="16" y1="16" x2="112" y2="16"/>
+    <line x1="16" y1="112" x2="112" y2="112"/>
+    <line x1="16" y1="16" x2="16" y2="112"/>
+    <line x1="112" y1="16" x2="112" y2="112"/>
+    <line x1="48" y1="16" x2="48" y2="112"/>
+    <line x1="80" y1="16" x2="80" y2="112"/>
+    <line x1="16" y1="64" x2="112" y2="64"/>
+  </g>
+  <circle cx="64" cy="32" r="12" fill="#cd853f" stroke="black" stroke-width="2"/>
+  <text x="64" y="37" font-size="16" text-anchor="middle" fill="red">帅</text>
+  <circle cx="64" cy="96" r="12" fill="#666" stroke="black" stroke-width="2"/>
+  <text x="64" y="101" font-size="16" text-anchor="middle" fill="black">将</text>
+</svg>
